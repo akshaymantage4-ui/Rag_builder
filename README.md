@@ -1,2 +1,6 @@
 # Rag_builder
-Project developed for rag system also included guardrails,observability
+conda create -n atlas python=3.12 -y
+
+conda activate atlas
+
+pip install -r requirements.txt
